@@ -26,7 +26,7 @@ The CrossBrowserTesting.com Jenkins Plugin passes your build step information to
 | CBT_OPERATING_SYSTEM | the apiname of the selected Operating System |
 | CBT_BROWSER | the apiname of the selected Browser |
 | CBT_RESOLUTION | the name of the selected Screen Resolution |
-| CBT_BROWSERNAME | the browser name without the version (*only for Javascript Selenium Tests*) |
+# | CBT_BROWSERNAME | the browser name without the version (*only for Javascript Selenium Tests*) |
 
 *** Build/Configure
 **** Build Feature
