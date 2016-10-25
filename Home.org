@@ -1,0 +1,43 @@
+* Features
+- Running Selenium Scripts in Python, Ruby, Java, and CSharp on CrossBrowserTesting.com
+* Installation
+** [[https://confluence.jetbrains.com/display/TCD10/Installing+Additional+Plugins][via the interface]]
+1. Click the *Administration*.
+2. Click *Plugins List*.
+3. Click the *Upload plugin zip*.
+4. Add the zip file of the CrossBrowserTesting Plugin. Click *Save*.
+5. Restart the TeamCity server.
+
+** [[https://confluence.jetbrains.com/display/TCD10/Installing+Additional+Plugins][by hand]] (*not recommended*)
+1. Download [[https://github.com/crossbrowsertesting/teamcity-plugin/releases/latest][crossbrowsertestingPlugin.zip]].
+2. Save the downloaded zip file into your `<TeamCity Data Directory>/plugins` directory.
+3. Restart the TeamCity server.
+
+* Configuration
+** Environment Variables
+The CrossBrowserTesting.com Jenkins Plugin passes your build step information to your Selenium scripts as environment variables. The exact syntax will vary depending on your scripting language.
+
+| Variable | Description |
+| CBT_USERNAME | the username used on CrossBrowserTesting.com for Selenium Testing |
+| CBT_APIKEY | the apikey used on CrossBrowserTesting.com for Selenium Testing |
+| CBT_BUILD_NAME | the Jenkins Project's name |
+| CBT_BUILD_NUMBER | the Jenkins Project's current build number |
+| CBT_OPERATING_SYSTEM | the apiname of the selected Operating System |
+| CBT_BROWSER | the apiname of the selected Browser |
+| CBT_RESOLUTION | the name of the selected Screen Resolution |
+| CBT_BROWSERNAME | the browser name without the version (*only for Javascript Selenium Tests*) |
+
+** Build/Configure
+*** Build Feature
+1. Configure your TeamCity Project
+2. Configure your Project Build (In *Edit Configuration Settings*)
+3. In *Build Features*, Select *Add Build Feature*
+4. From the dropdown, select *CrossBrowserTesting.com Build Feature*
+5. Input your CrossBrowserTesting.com User Name and API Key in the cooresponding textboxs.
+6. Input the full path to the directory where your selenium tests reside.
+7. Add the *Operating System*, *Browser*, and *Screen Resolution* that you want to run a Selenium Test on.
+8. Click *Save*.
+9. Click *Run* to start the build.
+
+** Output
+Results from you selenium test will output in the *Build Log* for that build.
