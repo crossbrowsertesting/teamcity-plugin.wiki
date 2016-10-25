@@ -1,20 +1,21 @@
-* Features
+* CrossBrowserTesting.com TeamCity Plugin
+** Features
 - Running Selenium Scripts in Python, Ruby, Java, and CSharp on CrossBrowserTesting.com
-* Installation
-** [[https://confluence.jetbrains.com/display/TCD10/Installing+Additional+Plugins][via the interface]]
+** Installation
+*** [[https://confluence.jetbrains.com/display/TCD10/Installing+Additional+Plugins][via the interface]]
 1. Click the *Administration*.
 2. Click *Plugins List*.
 3. Click the *Upload plugin zip*.
 4. Add the zip file of the CrossBrowserTesting Plugin. Click *Save*.
 5. Restart the TeamCity server.
 
-** [[https://confluence.jetbrains.com/display/TCD10/Installing+Additional+Plugins][by hand]] (*not recommended*)
+*** [[https://confluence.jetbrains.com/display/TCD10/Installing+Additional+Plugins][by hand]] (*not recommended*)
 1. Download [[https://github.com/crossbrowsertesting/teamcity-plugin/releases/latest][crossbrowsertestingPlugin.zip]].
 2. Save the downloaded zip file into your `<TeamCity Data Directory>/plugins` directory.
 3. Restart the TeamCity server.
 
-* Configuration
-** Environment Variables
+** Configuration
+*** Environment Variables
 The CrossBrowserTesting.com Jenkins Plugin passes your build step information to your Selenium scripts as environment variables. The exact syntax will vary depending on your scripting language.
 
 | Variable | Description |
@@ -27,8 +28,8 @@ The CrossBrowserTesting.com Jenkins Plugin passes your build step information to
 | CBT_RESOLUTION | the name of the selected Screen Resolution |
 | CBT_BROWSERNAME | the browser name without the version (*only for Javascript Selenium Tests*) |
 
-** Build/Configure
-*** Build Feature
+*** Build/Configure
+**** Build Feature
 1. Configure your TeamCity Project
 2. Configure your Project Build (In *Edit Configuration Settings*)
 3. In *Build Features*, Select *Add Build Feature*
@@ -39,5 +40,5 @@ The CrossBrowserTesting.com Jenkins Plugin passes your build step information to
 8. Click *Save*.
 9. Click *Run* to start the build.
 
-** Output
+*** Output
 Results from you selenium test will output in the *Build Log* for that build.
