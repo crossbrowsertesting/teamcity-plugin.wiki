@@ -16,13 +16,13 @@
 
 ** Configuration
 *** Environment Variables
-The CrossBrowserTesting.com Jenkins Plugin passes your build step information to your Selenium scripts as environment variables. The exact syntax will vary depending on your scripting language.
+The CrossBrowserTesting.com TeamCity Plugin passes your build step information to your Selenium scripts as environment variables. The exact syntax will vary depending on your scripting language.
 
 | Variable | Description |
 | CBT_USERNAME | the username used on CrossBrowserTesting.com for Selenium Testing |
 | CBT_APIKEY | the apikey used on CrossBrowserTesting.com for Selenium Testing |
-| CBT_BUILD_NAME | the Jenkins Project's name |
-| CBT_BUILD_NUMBER | the Jenkins Project's current build number |
+| CBT_BUILD_NAME | the TeamCity Project's name |
+| CBT_BUILD_NUMBER | the TeamCity Project's current build number |
 | CBT_OPERATING_SYSTEM | the apiname of the selected Operating System |
 | CBT_BROWSER | the apiname of the selected Browser |
 | CBT_RESOLUTION | the name of the selected Screen Resolution |
