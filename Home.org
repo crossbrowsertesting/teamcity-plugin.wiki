@@ -1,6 +1,8 @@
 * CrossBrowserTesting.com TeamCity Plugin
 ** Features
 - Running Selenium Scripts in Python, Ruby, Java, and CSharp on CrossBrowserTesting.com
+- Automated Starting and Stopping of the CrossBrowserTesting.com NodeJS local tunnel to test local and development webpages behind your firewall
+- Enable Test Views with links view videos and packet captures for Selenium scripts
 ** Installation
 *** [[https://confluence.jetbrains.com/display/TCD10/Installing+Additional+Plugins][via the interface]]
 1. Click the *Administration*.
@@ -25,6 +27,7 @@ The CrossBrowserTesting.com TeamCity Plugin passes your build step information t
 | CBT_BUILD_NUMBER | the TeamCity Project's current build number |
 | CBT_OPERATING_SYSTEM | the apiname of the selected Operating System |
 | CBT_BROWSER | the apiname of the selected Browser |
+| CBT_BROWSERS | an array of JSON objects containing the "operating_system", "browser", "resolution, and "browserName" of each configuration specified |
 | CBT_RESOLUTION | the name of the selected Screen Resolution |
 # | CBT_BROWSERNAME | the browser name without the version (*only for Javascript Selenium Tests*) |
 
@@ -34,11 +37,16 @@ The CrossBrowserTesting.com TeamCity Plugin passes your build step information t
 2. Configure your Project Build (In *Edit Configuration Settings*)
 3. In *Build Features*, Select *Add Build Feature*
 4. From the dropdown, select *CrossBrowserTesting.com Build Feature*
-5. Input your CrossBrowserTesting.com User Name and API Key in the cooresponding textboxs.
-6. Input the full path to the directory where your selenium tests reside.
-7. Add the *Operating System*, *Browser*, and *Screen Resolution* that you want to run a Selenium Test on.
-8. Click *Save*.
-9. Click *Run* to start the build.
+5. Input your CrossBrowserTesting.com User Name and API Key in the corresponding text boxes.
+6. Add the *Operating System*, *Browser*, and *Screen Resolution* that you want to run a Selenium Test on.
+7. Optional: Select *Use Local Tunnel* tests on webpages behind your firewall.
+8. Optional: Select *Enable Test Results Pages*.During your build, links on your sidebar will populate and allow you to interact with the test. You can view videos, snapshots, and network packet captures for Selenium Tests.
+7. Click *Save*.
 
+*** Execute a Selenium Test
+1. Execute a Selenium Test just as normally would with TeamCity.
+2. For example, if you were running a script written in python on a Unix machine, within the Build Steps, select Add Build Step and Command line.
+3. Enter the command to run your script ie. "python your_selenium_script.py"
+4. Click *Run* to run the selenium test.
 *** Output
 Results from you selenium test will output in the *Build Log* for that build.
