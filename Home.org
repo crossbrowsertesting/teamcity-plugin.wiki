@@ -1,7 +1,7 @@
 * CrossBrowserTesting.com TeamCity Plugin
 ** Features
 - Running Selenium Scripts in Python, Ruby, Java, and CSharp on CrossBrowserTesting.com
-- Automated Starting and Stopping of the CrossBrowserTesting.com NodeJS local tunnel to test local and development webpages behind your firewall
+- Automated Starting and Stopping of the CrossBrowserTesting.com NodeJS local tunnel to test local and development webpages behind your firewall (cbt_tunnels is bundled with the plugin. You do not need to install it separately)
 - Enable Test Views with links view videos and packet captures for Selenium scripts
 ** Installation
 *** [[https://confluence.jetbrains.com/display/TCD10/Installing+Additional+Plugins][via the interface]]
